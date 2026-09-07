@@ -61,7 +61,7 @@ export class PosCheckoutDto {
 
   @IsString()
   @IsOptional()
-  paymentMethod?: string = 'CASH';
+  paymentMethod?: string = 'UNPAID';
 
   @IsNumber()
   @IsOptional()

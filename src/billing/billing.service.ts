@@ -751,7 +751,10 @@ export class BillingService {
         invoice: linkedInvoice,
         payment: linkedPayment,
         finalAmount,
-        paymentType: paymentType || (linkedOrder?.paymentStatus === 'PAID' ? 'PAID' : (e.entryType === 'PAYMENT' ? 'PAYMENT' : null)),
+        paymentType:
+          paymentType ||
+          linkedOrder?.paymentStatus ||
+          (e.entryType === 'PAYMENT' ? 'PAYMENT' : 'UNPAID'),
         withGST,
         taxAmount,
       };

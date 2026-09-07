@@ -46,7 +46,7 @@ class PosCheckoutDto {
     transportName;
     ctn;
     items;
-    paymentMethod = 'CASH';
+    paymentMethod = 'UNPAID';
     discountTotal = 0;
     discountType;
     discountPercent;

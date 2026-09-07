@@ -490,7 +490,7 @@ export declare class BillingService {
             invoice: any;
             payment: any;
             finalAmount: any;
-            paymentType: string | null;
+            paymentType: any;
             withGST: boolean | null;
             taxAmount: any;
             id: string;
