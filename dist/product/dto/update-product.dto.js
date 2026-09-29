@@ -93,6 +93,7 @@ class UpdateProductDto {
     description;
     categoryId;
     catalogueId;
+    sourceCatalogueId;
     moq;
     wholesalerMoq;
     fixQty;
@@ -161,6 +162,11 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], UpdateProductDto.prototype, "catalogueId", void 0);
+__decorate([
+    (0, class_validator_1.IsMongoId)(),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", String)
+], UpdateProductDto.prototype, "sourceCatalogueId", void 0);
 __decorate([
     (0, class_validator_1.IsInt)(),
     (0, class_validator_1.IsOptional)(),

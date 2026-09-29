@@ -84,6 +84,7 @@ export declare class CreatePurchaseInvoiceItemDto {
 }
 export declare class CreatePurchaseInvoiceDto {
     invoiceNumber: string;
+    excelFileName?: string;
     invoiceDate: string;
     supplierId: string;
     businessState: string;

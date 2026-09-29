@@ -1122,6 +1122,7 @@ model PurchasedProduct {
 model PurchaseInvoice {
   id             String   @id @default(auto()) @map("_id") @db.ObjectId
   invoiceNumber  String   @unique @map("invoice_number")
+  excelFileName  String?  @map("excel_file_name")
   invoiceDate    DateTime @map("invoice_date")
   supplierId     String   @map("supplier_id") @db.ObjectId
   businessState  String   @map("business_state")

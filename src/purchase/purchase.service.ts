@@ -357,6 +357,7 @@ export class PurchaseService {
       const invoice = await tx.purchaseInvoice.create({
         data: {
           invoiceNumber: dto.invoiceNumber,
+          excelFileName: dto.excelFileName,
           invoiceDate: new Date(dto.invoiceDate),
           supplierId: dto.supplierId,
           businessState: dto.businessState,

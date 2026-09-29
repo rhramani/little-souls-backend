@@ -92,6 +92,10 @@ export class UpdateProductDto {
   @IsOptional()
   catalogueId?: string;
 
+  @IsMongoId()
+  @IsOptional()
+  sourceCatalogueId?: string;
+
   @IsInt()
   @IsOptional()
   moq?: number;

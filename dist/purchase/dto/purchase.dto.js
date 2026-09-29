@@ -473,6 +473,7 @@ __decorate([
 ], CreatePurchaseInvoiceItemDto.prototype, "brand", void 0);
 class CreatePurchaseInvoiceDto {
     invoiceNumber;
+    excelFileName;
     invoiceDate;
     supplierId;
     businessState;
@@ -495,6 +496,11 @@ __decorate([
     (0, class_validator_1.IsNotEmpty)(),
     __metadata("design:type", String)
 ], CreatePurchaseInvoiceDto.prototype, "invoiceNumber", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", String)
+], CreatePurchaseInvoiceDto.prototype, "excelFileName", void 0);
 __decorate([
     (0, class_validator_1.IsString)(),
     (0, class_validator_1.IsNotEmpty)(),
