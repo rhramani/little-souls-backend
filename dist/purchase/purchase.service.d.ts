@@ -39,6 +39,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -180,6 +181,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -242,6 +244,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -351,6 +354,7 @@ export declare class PurchaseService {
                 withGst: boolean;
                 supplierId: string;
                 discountOther: number | null;
+                excelFileName: string | null;
                 businessState: string;
                 gstRate: number;
                 subtotal: number;
@@ -411,6 +415,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -513,6 +518,7 @@ export declare class PurchaseService {
         withGst: boolean;
         supplierId: string;
         discountOther: number | null;
+        excelFileName: string | null;
         businessState: string;
         gstRate: number;
         subtotal: number;
@@ -591,6 +597,7 @@ export declare class PurchaseService {
         withGst: boolean;
         supplierId: string;
         discountOther: number | null;
+        excelFileName: string | null;
         businessState: string;
         gstRate: number;
         subtotal: number;
@@ -669,6 +676,7 @@ export declare class PurchaseService {
         withGst: boolean;
         supplierId: string;
         discountOther: number | null;
+        excelFileName: string | null;
         businessState: string;
         gstRate: number;
         subtotal: number;
@@ -689,6 +697,7 @@ export declare class PurchaseService {
         withGst: boolean;
         supplierId: string;
         discountOther: number | null;
+        excelFileName: string | null;
         businessState: string;
         gstRate: number;
         subtotal: number;
@@ -728,6 +737,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -779,6 +789,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;
@@ -830,6 +841,7 @@ export declare class PurchaseService {
             withGst: boolean;
             supplierId: string;
             discountOther: number | null;
+            excelFileName: string | null;
             businessState: string;
             gstRate: number;
             subtotal: number;

@@ -150,8 +150,8 @@ let CatalogueService = CatalogueService_1 = class CatalogueService {
         const trimmed = rawSku.trim();
         if (/\s/.test(trimmed) || /^(WhatsApp|IMG|DSC|PXL|Photo|Picture)/i.test(trimmed)) {
             let clean = trimmed.toUpperCase().replace(/\s+/g, '-').replace(/[^A-Z0-9\-]/g, '');
-            if (clean.length > 8) {
-                clean = clean.slice(0, 8).replace(/-+$/, '');
+            if (clean.length > 16) {
+                clean = clean.slice(0, 16).replace(/-+$/, '');
             }
             if (clean)
                 return clean;
@@ -169,7 +169,7 @@ let CatalogueService = CatalogueService_1 = class CatalogueService {
         let counter = 1;
         while (usedSkus.has(finalSku.toUpperCase())) {
             const suffix = counter.toString();
-            const maxLen = baseSku.length > 8 ? 30 : 8;
+            const maxLen = baseSku.length > 16 ? 30 : 16;
             const head = baseSku
                 .slice(0, Math.max(1, maxLen - suffix.length))
                 .replace(/-+$/, '');

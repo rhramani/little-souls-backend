@@ -22,6 +22,7 @@ export declare class UpdateProductDto {
     description?: string;
     categoryId?: string;
     catalogueId?: string;
+    sourceCatalogueId?: string;
     moq?: number;
     wholesalerMoq?: number;
     fixQty?: number;

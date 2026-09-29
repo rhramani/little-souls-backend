@@ -529,9 +529,12 @@ export class ProductService {
     const updatedProduct = await this.prisma.$transaction(async (tx) => {
       let nextCatalogueIds: string[] | undefined = undefined;
       if (dto.catalogueId) {
-        nextCatalogueIds = Array.from(
-          new Set([...(product.catalogueIds || []), dto.catalogueId]),
-        );
+        const existingIds = product.catalogueIds || [];
+        // If a sourceCatalogueId is provided it's a "move" — remove the old catalogue
+        const base = dto.sourceCatalogueId
+          ? existingIds.filter((cid) => cid !== dto.sourceCatalogueId)
+          : existingIds;
+        nextCatalogueIds = Array.from(new Set([...base, dto.catalogueId]));
       } else if (dto.categoryId) {
         const cat = await tx.category.findUnique({
           where: { id: dto.categoryId },

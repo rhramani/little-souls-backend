@@ -322,6 +322,10 @@ export class CreatePurchaseInvoiceDto {
   invoiceNumber: string;
 
   @IsString()
+  @IsOptional()
+  excelFileName?: string;
+
+  @IsString()
   @IsNotEmpty()
   invoiceDate: string;
 
